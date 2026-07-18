@@ -22,6 +22,13 @@ from ._types import SearchResponse, SearchResult
 
 __version__ = "0.1.0"
 
+# Forgiving aliases: the brand is written SERPdive, so any reasonable guess at
+# the class name imports fine. Canonical (docs, examples) stays SerpDive.
+Serpdive = SerpDive
+SERPdive = SerpDive
+AsyncSerpdive = AsyncSerpDive
+AsyncSERPdive = AsyncSerpDive
+
 __all__ = [
     "SerpDive",
     "AsyncSerpDive",
