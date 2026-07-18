@@ -20,7 +20,7 @@ from ._errors import (
 )
 from ._types import SearchResponse, SearchResult
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 # Forgiving aliases: the brand is written SERPdive, so any reasonable guess at
 # the class name imports fine. Canonical (docs, examples) stays SerpDive.
