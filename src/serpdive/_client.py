@@ -141,7 +141,9 @@ class SerpDive(_BaseClient):
 
         Args:
             query: What you want to know, plain natural language.
-            model: "mako" (fast, the default) or "moby" (reads whole pages).
+            model: "mako" (fast, the default), "krill" (free and unlimited under
+                fair use — smallest payload, one request at a time, low
+                priority, no answer) or "moby" (reads whole pages).
             answer: Set True to also get a written answer built from the sources.
             max_results: Hard cap on delivered results (1-10).
             **extra: Forward-compatibility escape hatch; sent verbatim.

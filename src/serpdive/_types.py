@@ -29,7 +29,7 @@ class SearchResponse:
 
     query: str
     results: List[SearchResult]
-    #: which model answered (`mako` or `moby`)
+    #: which model answered (`krill`, `mako` or `moby`)
     model: Optional[str] = None
     response_time_ms: Optional[int] = None
     #: the written answer; only set when `answer=True` was requested
