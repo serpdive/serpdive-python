@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "serpdive"
-version = "0.2.0"
+version = "0.2.1"
 description = "Official Python SDK for SERPdive, the AI Search API: answer-ready web content for LLMs and agents"
 readme = "README.md"
 license = { text = "MIT" }

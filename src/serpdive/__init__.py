@@ -20,7 +20,12 @@ from ._errors import (
 )
 from ._types import SearchResponse, SearchResult
 
-__version__ = "0.1.1"
+from importlib.metadata import PackageNotFoundError, version as _pkg_version
+
+try:  # single source of truth: the installed distribution
+    __version__ = _pkg_version("serpdive")
+except PackageNotFoundError:  # running from a source tree, not installed
+    __version__ = "0.0.0.dev0"
 
 # Forgiving aliases: the brand is written SERPdive, so any reasonable guess at
 # the class name imports fine. Canonical (docs, examples) stays SerpDive.
